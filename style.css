@@ -1,0 +1,90 @@
+/* 全局样式 - 清新淡雅背景 */
+body {
+  font-family: "Ma Shan Zheng", cursive;
+  /* 关键修改：浅粉色底色，无重复背景 */
+  background-color: #fff5f8; 
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+
+/* 粉色主题色 */
+:root {
+  --pink-main: #ffc0cb;
+  --pink-light: #fff0f5;
+  --pink-dark: #ff69b4;
+}
+
+/* 自定义组件 */
+.kitty-bg {
+  background-color: rgba(255, 255, 255, 0.9);
+  border-radius: 15px;
+  box-shadow: 0 0 15px rgba(255, 105, 180, 0.1);
+  margin: 10px;
+}
+
+.kitty-title {
+  color: var(--pink-dark);
+  font-size: 2.5rem;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.kitty-subtitle {
+  color: var(--pink-dark);
+  font-size: 1.8rem;
+}
+
+.text-pink {
+  color: var(--pink-dark) !important;
+}
+
+.bg-pink-light {
+  background-color: var(--pink-light) !important;
+}
+
+.border-pink {
+  border-color: var(--pink-main) !important;
+}
+
+/* 按钮样式 */
+.btn-pink {
+  background-color: var(--pink-dark);
+  color: white;
+  border: none;
+}
+
+.btn-pink:hover {
+  background-color: #ff1493;
+  color: white;
+}
+
+/* 卡片与进度条 */
+.card {
+  border-radius: 15px;
+  border: 2px solid var(--pink-main);
+  background-color: rgba(255, 255, 255, 0.8);
+}
+
+.progress {
+  height: 25px;
+  border-radius: 12px;
+  border: 1px solid var(--pink-main);
+}
+
+.progress-bar {
+  background-color: var(--pink-dark);
+}
+
+/* 响应式 */
+@media (max-width: 768px) {
+  .kitty-title {
+    font-size: 2rem;
+  }
+  .kitty-subtitle {
+    font-size: 1.5rem;
+  }
+}
